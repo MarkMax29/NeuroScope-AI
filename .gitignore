@@ -1,0 +1,19 @@
+# Mediu virtual Python
+.venv/
+
+# Fisiere temporare Python
+__pycache__/
+*.pyc
+
+# Date medicale - nu le urcam pe GitHub
+data/
+*.nii
+*.nii.gz
+
+# Modele AI antrenate
+*.pth
+*.pt
+*.ckpt
+
+# Fisiere specifice editorului
+.vscode/
